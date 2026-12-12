@@ -6,17 +6,18 @@
   <meta name="theme-color" content="#fbf2e8">
   <meta name="description" content="郭振宇的个人主页，从直播间、商家店铺到北京的 AI 课堂。">
   <title>郭振宇 · 振宇的工作台</title>
-  <link rel="stylesheet" href="style.css?v=story-image-20261112">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=tools-20261213">
+  <script src="site.js?v=tools-20261213" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
   <header class="header">
     <a class="brand" href="#top">郭振宇<span>.</span></a>
     <nav aria-label="站内导航">
-      <a href="#story">我的经历</a>
+      <a href="#story"><span class="nav-prefix">我的</span>经历</a>
       <a href="#about">关于我</a>
-      <a class="pill" href="#next">AI 电商 ↓</a>
+      <a href="#next">AI 电商</a>
+      <a class="pill" href="#tools">小工具</a>
     </nav>
   </header>
 
@@ -88,7 +89,106 @@
         </div>
       </div>
     </section>
+    <section class="wrap tools" id="tools" aria-labelledby="tools-title">
+      <div class="tools-heading">
+        <p class="eyebrow">04 / 个人项目</p>
+        <h2 id="tools-title">我做的小工具</h2>
+      </div>
+      <div class="tool-grid">
+        <article class="tool" id="jiujiu" aria-labelledby="jiujiu-name">
+          <a class="tool-cover" href="assets/tools/jiujiu-pool.png" data-preview="collector" aria-label="预览揪揪采集的作品池">
+            <img src="assets/tools/jiujiu-pool.png" width="1366" height="844" loading="lazy" alt="揪揪采集的作品列表与点赞、收藏对比图">
+          </a>
+          <div class="tool-name">
+            <img src="assets/tools/jiujiu.png" width="48" height="48" loading="lazy" alt="">
+            <h3 id="jiujiu-name">揪揪采集</h3>
+            <span>Mac / Windows</span>
+          </div>
+          <p>刷到一条好口播，我会把它收进作品池。按点赞和收藏筛出值得细看的作品，拆开头、看结构，再写下自己的选题和拍法。</p>
+          <div class="tool-actions">
+            <a class="pill" href="https://g1696153263.github.io/jiujiu-collector/" target="_blank" rel="noopener noreferrer">下载桌面版</a>
+            <a class="tool-link" href="assets/tools/jiujiu-pool.png" data-preview="collector">看操作演示</a>
+          </div>
+        </article>
+        <article class="tool" id="yijian" aria-labelledby="yijian-name">
+          <a class="tool-cover" href="assets/tools/yijian-board.png" data-preview="wardrobe" aria-label="预览衣见的搭配工作台">
+            <img src="assets/tools/yijian-board.png" width="1350" height="840" loading="lazy" alt="衣见工作台上的人像、服装和姿势参考">
+          </a>
+          <div class="tool-name">
+            <img src="assets/tools/yijian.png" width="48" height="48" loading="lazy" alt="">
+            <h3 id="yijian-name">衣见</h3>
+            <span>Mac 本地版</span>
+          </div>
+          <p>想看一件外套穿上身是什么样？选一张人像和一套衣服，AI 就能在我的 Mac 上生成试穿图。再加一张姿势参考，还能换个动作看效果。</p>
+          <div class="tool-actions">
+            <a class="pill" href="assets/tools/yijian-standing.png" data-preview="wardrobe" data-view="compare">看试穿对比</a>
+            <a class="tool-link" href="assets/tools/yijian-board.png" data-preview="wardrobe">看工作台</a>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
+  <dialog id="collector" class="demo" aria-labelledby="collector-title">
+    <div class="demo-head">
+      <h2 id="collector-title">揪揪采集</h2>
+      <form method="dialog"><button class="close-demo" aria-label="关闭演示">×</button></form>
+    </div>
+    <div class="demo-switch" role="group" aria-label="揪揪采集操作步骤">
+      <button aria-controls="pool" aria-pressed="true">筛作品</button>
+      <button aria-controls="script" aria-pressed="false">拆口播</button>
+      <button aria-controls="idea" aria-pressed="false">存选题</button>
+    </div>
+    <figure id="pool">
+      <a href="assets/tools/jiujiu-pool.png" target="_blank" rel="noopener">
+        <img src="assets/tools/jiujiu-pool.png" alt="放大查看作品池中的 8 条模拟案例" width="1366" height="844" loading="lazy">
+      </a>
+      <figcaption>这条模拟口播有 1.82 万个赞、2.96 万次收藏。我想知道，大家想留着反复看的是什么？</figcaption>
+    </figure>
+    <figure id="script" hidden>
+      <a href="assets/tools/jiujiu-script.png" target="_blank" rel="noopener">
+        <img src="assets/tools/jiujiu-script.png" alt="放大查看口播拆解和改编示例" width="1366" height="844" loading="lazy">
+      </a>
+      <figcaption>原稿给了一份拍摄检查表。我挑出其中一条，打算把同一句话录两次，让观众听听删掉半句之后的区别。</figcaption>
+    </figure>
+    <figure id="idea" hidden>
+      <a href="assets/tools/jiujiu-idea.png" target="_blank" rel="noopener">
+        <img src="assets/tools/jiujiu-idea.png" alt="放大查看保存在选题库的拍摄方案" width="1366" height="844" loading="lazy">
+      </a>
+      <figcaption>把新选题「口播卡壳，先听一遍自己的录音」连同参考作品、开头和拍法一起保存，拍摄时就能找回来。</figcaption>
+    </figure>
+    <div class="demo-foot">模拟案例 · 点图片可看大图<a href="https://g1696153263.github.io/jiujiu-collector/" target="_blank" rel="noopener noreferrer">下载桌面版</a></div>
+  </dialog>
+  <dialog id="wardrobe" class="demo" aria-labelledby="wardrobe-title">
+    <div class="demo-head">
+      <h2 id="wardrobe-title">衣见</h2>
+      <form method="dialog"><button class="close-demo" aria-label="关闭演示">×</button></form>
+    </div>
+    <div class="demo-switch" role="group" aria-label="衣见实测">
+      <button aria-controls="board" aria-pressed="true">工作台</button>
+      <button aria-controls="compare" aria-pressed="false">试穿对比</button>
+    </div>
+    <figure id="board">
+      <a href="assets/tools/yijian-board.png" target="_blank" rel="noopener">
+        <img src="assets/tools/yijian-board.png" alt="放大查看衣见 Mac 版参考画板" width="1350" height="840" loading="lazy">
+      </a>
+      <figcaption>我用同一张人像和同一套衣服试了两次，第二次多放了一张坐姿参考。切到「试穿对比」就能看到两次本机生成的结果。</figcaption>
+    </figure>
+    <figure id="compare" hidden>
+      <div class="try-on">
+        <img src="assets/tools/yijian-sitting.png" width="720" height="896" loading="lazy" alt="加上坐姿参考后生成的试穿图">
+        <img class="standing" src="assets/tools/yijian-standing.png" width="720" height="896" loading="lazy" alt="只使用人像和服装生成的站姿试穿图">
+        <span class="divider" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="调整站姿试穿图的显示比例" aria-describedby="compare-guide">
+      </div>
+      <div class="compare-controls">
+        <button data-position="100">只看站姿</button>
+        <button data-position="50">并排看</button>
+        <button data-position="0">只看坐姿</button>
+      </div>
+      <figcaption id="compare-guide">左右拖动，放大看细节。站姿只用了人像和服装，坐姿多加了一张姿势参考。两张都是 Mac 本地生成的 AI 试穿图。</figcaption>
+    </figure>
+    <div class="demo-foot"><span>衣见基于 <a href="https://github.com/atuizz/posewear/tree/8dbc8815d059f3b42ce196fd757657b23f2cc8a9" target="_blank" rel="noopener noreferrer">PoseWear</a> 改编，图库素材归原作者所有。</span></div>
+  </dialog>
   <footer class="wrap footer"><span>振宇的工作台</span><a href="#top">回到顶部 ↑</a></footer>
 </body>
 </html>
